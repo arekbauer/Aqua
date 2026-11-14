@@ -10,7 +10,7 @@ import com.arekb.aqua.wear.ui.theme.AquaWearTheme
 @WearPreviewDevices
 @WearPreviewFontScales
 @Composable
-fun TodayScreenPreview() {
+fun TodayScreenPreviewT() {
     AquaWearTheme {
         TodayScreenContent(
             state = TodayState(
